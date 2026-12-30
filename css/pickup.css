@@ -1,0 +1,9 @@
+#pickup p{margin:14px 0 18px;font-size:15px}
+#pickup label{font-size:14px;letter-spacing:.1em}
+#incoming{width:100%;font-size:16px;min-height:46px;margin:6px 0 12px;padding:10px 12px;color:#fff3de;border-radius:12px;background:#190f1933;border:1px solid #f4d3a278}
+#incoming::placeholder{color:#efdbccaa}
+#pickup .actions{gap:9px;flex-wrap:wrap}
+#pickup .actions button{flex:1;font-size:15px;letter-spacing:0;min-width:116px;white-space:nowrap}
+#pickup #chooseLetter{margin-top:15px}
+#fileStatus{display:block;min-height:2.5em}
+#editor #receiveHere{font-size:14px}

@@ -1,0 +1,113 @@
+#message,#wishPage{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(84px,11vh) 16px max(24px,var(--safe));gap:clamp(18px,3vh,32px)}
+#paper{background:radial-gradient(ellipse at 95% 0%,#ffefa9a6,transparent 38%),repeating-linear-gradient(102deg,#edc57309 0 1px,transparent 1px 4px),linear-gradient(135deg,#fff6df,#fffaf0 50%,#ffefcc);box-shadow:0 12px 64px #02091899,inset 0 0 0 9px #fff6e2,inset 0 0 0 10px #ceb183,inset 0 0 55px #cc9c4930;max-height:calc(100% - 66px);overflow:auto;scrollbar-width:thin;scrollbar-color:#c1a77a transparent;padding:clamp(26px,4.8vh,52px) clamp(30px,5vw,65px) 32px;width:min(580px,100%);border-radius:5px;font:normal 1.125rem/1.92 var(--serif);letter-spacing:.03em;color:#39291c;animation:enter .7s both}
+#paper .eyebrow{color:#935d28;letter-spacing:.26em}
+#salute{margin:1em 0 .55em;font-size:1.25em}
+#prose{white-space:pre-wrap;overflow-wrap:anywhere}
+#prose p{animation:enter .78s both;min-height:.8em}
+#signature{text-align:right;margin-top:1em;color:#795221;font:1.18em/1.7 KaiTi,STKaiti,var(--serif);animation:enter .65s both}
+#memory{max-width:92%;max-height:32vh;display:block;margin:22px auto 0;border:6px solid white;box-shadow:0 5px 16px #31190532;transform:rotate(-2deg)}
+.paperStar{display:block;width:24px;height:24px;margin:15px auto 0;color:#be8a41}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+#wishPage{gap:0;text-align:center}
+.lampGroup{position:relative;display:grid;place-items:center;height:min(40vh,415px);margin-bottom:2vh}
+.lantern{height:100%;aspect-ratio:180/232;max-width:220px;position:absolute;cursor:grab;touch-action:none;filter:drop-shadow(0 0 32px #ffaa3573);animation:float 4.5s infinite}
+.lantern svg{height:100%;max-width:100%}
+#wishForm{width:min(450px,96%);transition:opacity .5s}
+#wishForm p{margin:12px auto 22px;font-size:.875rem;color:#f5e7cd}
+#wishText{text-align:center;margin:22px auto 0;background:#07142ed4;border-radius:28px;padding:12px 18px}
+.flying #wishForm{opacity:0;pointer-events:none}
+.flying #lantern{animation:fly 4.7s ease-in forwards}
+@keyframes fly{0%{transform:translateY(-3%)}40%{transform:translate(-24%,-20vh) scale(.67) rotate(-6deg)}100%{transform:translate(20%,-56vh) scale(.18);opacity:.18}}
+.endtext{top:36%;pointer-events:none;text-shadow:0 2px 18px #000}
+.endtext h2{font-size:clamp(1.55rem,4.5vw,3.6rem);margin:20px 0;animation:enter 1.2s both}
+#echo{padding:0 20px;overflow-wrap:anywhere;font-size:1.07rem;letter-spacing:.1em}
+dialog{background:radial-gradient(ellipse at 100% 0%,#1b385e,#07142d 63%);width:min(480px,94vw);max-height:90%;max-height:90dvh;overflow:auto;border:1px solid var(--fine);border-radius:22px;color:#fff1d3;padding:32px;box-shadow:0 20px 100px #0008;scrollbar-width:thin}
+dialog::backdrop{background:#020818b5;backdrop-filter:blur(9px)}
+dialog h2{margin:6px auto 18px}
+dialog .close{position:absolute;top:20px;right:20px;border:0;background:none}
+dialog .eyebrow{font-size:12px;text-indent:0;letter-spacing:.27em}
+.pair{display:flex;gap:14px}
+label{display:block;flex:1;font-size:.94rem;min-width:0;margin:8px auto;cursor:pointer}
+textarea,input{display:block;margin-top:5px;background:#0003;border:1px solid #ffffff35;padding:10px 13px;border-radius:10px;width:100%;font:1rem/1.65 "PingFang SC","Microsoft YaHei",sans-serif;color:#fff6df}
+textarea{resize:vertical}
+input::placeholder,textarea::placeholder{color:#c3cde1ac}
+.upload{justify-content:flex-start;font-size:.875rem;gap:12px}
+#browse{display:inline-flex;align-items:center;gap:5px;flex:none;padding:0 12px;min-height:38px;margin:6px 0;font-size:inherit}
+#photo{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+#browse:focus-within{outline:1px solid}
+#reset{margin-left:auto}
+small,.plain{display:block;color:#c2cde0;font-size:.875rem;letter-spacing:.02em;margin:12px auto;text-align:left}
+.plain{color:var(--gold);margin:14px auto 0;text-align:center}
+dialog .actions{margin-top:18px}
+dialog .actions>*{flex:auto}
+#postcard{display:block;max-width:100%;max-height:55vh;margin:auto}
+#result small{text-align:center}
+#notice{position:fixed;inset:auto 50% 15% auto;width:max-content;max-width:93%;padding:12px 22px;background:#07142df5;border:1px solid var(--fine);border-radius:22px;transform:translateX(50%);text-align:center;z-index:50;pointer-events:none}
+#ending .actions{gap:10px}
+#ending .actions>*{padding-inline:17px}
+@media(max-width:700px){
+ header{top:max(env(safe-area-inset-top),18px)}
+ .circle,nav .glass{min-height:40px}
+ .circle{width:40px}
+ #brand{font-size:1rem;gap:4px;letter-spacing:.14em}
+ #brand svg{width:34px;height:34px}
+ nav,.actions{gap:9px}
+ nav .glass{font-size:.875rem;padding:0 13px}
+ #full{display:none}
+ .greeting{top:15.5%}
+ h1{width:min(84vw,56vh);margin:1.3vh auto}
+ #intro{font-size:clamp(15px,4.1vw,18px);letter-spacing:.1em}
+ .lines{gap:.75em}
+ .lines:before,.lines:after{width:10vw}
+ .post{width:min(75vw,45vh);top:53.5%}
+ .openarea{top:70.6%}
+ .count{bottom:max(var(--safe),4.1%)}
+ #timer em{margin:0 .12em}
+ #secret{right:4%;top:38%}
+ .glass,.primary{padding:0 17px;font-size:.94rem}
+ #ending .actions>*{padding:0 13px;letter-spacing:0;font-size:.875rem;gap:5px}
+ #ending .actions{gap:6px}
+ #paper{font-size:1rem;line-height:1.89}
+ dialog{padding:25px 18px}
+ #wishForm p{font-size:.875rem;letter-spacing:0}
+ #world #vista{width:118%;min-width:auto}
+}
+@media(max-aspect-ratio:4/5){#world #vista{width:100%}.greeting{top:15%}.openarea{top:69%}}
+@media(min-width:701px) and (min-height:711px){.post{top:56.3%}.openarea{top:73%}}
+#intro{overflow-wrap:anywhere}
+@supports(height:100dvh){
+ @media(max-width:700px){.post{width:min(75vw,44dvh)}h1{width:min(84vw,55dvh)}}
+}
+@media(max-height:710px){
+ .greeting{top:12.5%}h1{width:min(55vh,80vw);margin:1vh auto}
+ .post{width:min(44vh,68vw);top:54%}.openarea{top:70.5%}
+ #timerLabel{font-size:.8rem}
+ .count{bottom:3%}
+ #paper{padding-top:24px}
+ #message{gap:12px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ header{top:10px}
+ .greeting{top:19%;width:50%;left:25%}
+ .post{left:74%;width:36%;top:42%}
+ .openarea{left:74%;top:78%}
+ .count{width:50%;left:25%}
+ .eyebrow{letter-spacing:.23em}
+ #intro{font-size:14px;letter-spacing:.05em}
+ .dock{bottom:3%}
+ #hint{display:none}
+ #secret{display:none}
+ #message{padding:60px 10px 12px;gap:8px}
+ #wishPage{flex-direction:row;gap:9%;padding:54px 10px 10px}
+ .lampGroup{width:24%}
+ #wishForm{width:55%}
+ #wishForm p,#wishText{margin:8px auto}
+}
+@media(max-width:370px){#ending .actions svg{display:none}#timer{gap:.3em}#open{min-height:43px}#intro{letter-spacing:.04em}}
+@media(min-width:701px) and (max-aspect-ratio:4/5){.greeting{top:12.3%}}
+@media(min-width:701px) and (min-height:521px) and (max-height:710px){.greeting{top:11.8%}.post{top:55.8%}h1{width:52vh;margin:.6vh auto}#intro{font-size:16px}}
+@media(max-width:700px){.airTitle{font-size:clamp(17px,5.7vw,24px)}}
+@media(max-width:375px){#editor .actions>*{font-size:.875rem;padding-inline:12px}.upload{gap:6px}#paper{padding-inline:24px}}
+@media(max-height:500px) and (orientation:portrait){#wishPage{padding-top:70px}.lampGroup{height:12vh}#wishForm p,#wishText{margin:6px auto}}
+@media(min-aspect-ratio:19/9) and (max-height:520px){.post{width:70vh}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}}

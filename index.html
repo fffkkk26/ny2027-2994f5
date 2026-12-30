@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta name="edition" content="opensource">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#33040c">
+<meta name="description" content="和小羊一起逛跨年广场，集星放烟花，拆开来信，再放一盏心愿灯。">
+<meta name="referrer" content="no-referrer">
+<title>你好，2027 · 岁序更新</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23061736'/%3E%3Cpath d='M16 1 Q17 15 30 16 Q17 17 16 31 Q15 17 2 16 Q15 15 16 1' fill='%23ffe1a0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/scenes.css">
+<link rel="stylesheet" href="./css/theme-festival.css">
+<link rel="stylesheet" href="./css/plaza.css">
+<link rel="stylesheet" href="./css/mail.css">
+<link rel="stylesheet" href="./css/pickup.css">
+</head>
+<body data-scene="home" data-theme="red">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="sealed" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v3"/><circle cx="12" cy="15" r=".75"/></symbol>
+<symbol id="shine" viewBox="0 0 40 40"><path d="M20 0C21.8 16.9 22.8 17.8 40 20C22.9 21.9 21.9 23.2 20 40C18.1 23.2 17.1 21.9 0 20C17.1 18.1 18.1 16.8 20 0" fill="currentColor" stroke="none"/></symbol>
+<symbol id="starwheel" viewBox="0 0 24 24"><path d="M12 1v5m0 12v5M1 12h5m12 0h5M4.2 4.2l4 4m7.6 7.6 4 4m-15.6 0 4-4m7.6-7.6 4-4M9 12l3-3 3 3-3 3Z"/><circle cx="7.5" cy="2" r=".5"/><circle cx="21" cy="8" r=".5"/><circle cx="2" cy="16" r=".5"/><circle cx="15.5" cy="22" r=".5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="m16 2 1.4 3.6L21 7l-3.6 1.4L16 12l-1.4-3.6L11 7l3.6-1.4Z"/></symbol>
+<symbol id="present" viewBox="0 0 24 24"><path d="M4 11v10h16V11M2 7h20v4H2zm10 0v14M12 7C8-3 1 7 8 7h8c7 0 0-10-4 0Z"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 16 8M6 18l.6-7.5L14.4 3A4.6 4.6 0 0 1 21 9.6L17.5 13H13l2 2-2.5 2.5Z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 8v8M20 10v4"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M4 11v2M8 9v6M12 7v10M16 9v6M20 11v2M3 3l18 18"/></symbol>
+<symbol id="letter" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6.5q1 1 2 0L21 6M3 18l6-6M21 18l-6-6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M4 5v5h5M4 10a8.2 8.2 0 1 1 1 7"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 17 6-6 5 5 3-3 4 4"/><circle cx="15.5" cy="8.5" r="1.6"/></symbol>
+<symbol id="lamp" viewBox="0 0 24 24"><path d="M4 7C4 2 20 2 20 7l-3 11q-5 3-10 0Zm3 11q5-3 10 0M12 3v14M12 19v3"/></symbol>
+</defs></svg>
+<div id="world" aria-hidden="true"><picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/images/vista-portrait.webp"><img id="vista" alt="" src="./assets/images/vista.webp" fetchpriority="high"></picture><picture id="redscape"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/images/bund-portrait.webp"><img id="bund" alt="" src="./assets/images/bund.webp" fetchpriority="high"></picture><div class="veil"></div><canvas id="sky"></canvas></div>
+<img id="quay" src="./assets/images/quay.webp" alt="" hidden>
+<img id="kiosks" src="./assets/images/kiosks.webp" alt="" hidden>
+<img id="charms" src="./assets/images/charms.webp" alt="" hidden>
+<audio id="fest" preload="none" loop src="./assets/audio/fest.mp3"></audio>
+<header>
+<button id="brand" aria-label="岁序更新，回到封面">
+<svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="24" cy="25" r="16" fill="none" stroke="currentColor" stroke-width=".9"/><ellipse cx="24" cy="25" rx="24" ry="8" transform="rotate(-35,24,25)" fill="none" stroke="currentColor" stroke-width="1"/><use href="#shine" x="9" y="5" width="30" height="40" preserveAspectRatio="none"/><use href="#shine" x="34" y="2" width="12" height="12"/></svg>
+岁序更新</button>
+<nav><button id="guide" class="glass" aria-label="打开广场导览" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></svg><span>广场导览</span></button><button id="theme" class="glass" title="切换主题"><svg><use href="#moon"/></svg><span>星河来信</span></button>
+<button id="music" aria-label="播放音乐" class="circle" title="播放音乐"><svg><use href="#sound"/></svg></button>
+<button id="full" aria-label="全屏" title="全屏" class="circle"><svg><use href="#expand"/></svg></button></nav>
+</header>
+<button class="glass" id="plaza" aria-label="跨年广场"><canvas id="sheepBadge" width="120" height="120" aria-hidden="true"></canvas>跨年广场</button>
+<main>
+<section id="home" aria-label="新年信封面">
+<div class="greeting">
+<div class="eyebrow lines">HAPPY NEW YEAR</div>
+<h1 aria-label="2027"><img id="goldType" src="./assets/images/gold-type.webp" alt=""><svg viewBox="0 0 510 170" aria-hidden="true">
+<defs>
+<linearGradient id="foil" x1=".2" x2=".4" y1="0" y2="1"><stop stop-color="#ffdf9f"/><stop offset=".26" stop-color="#fff6d8"/><stop offset=".5" stop-color="#f7cd8a"/><stop offset=".68" stop-color="#dfa862"/><stop offset=".86" stop-color="#ffe4ad"/><stop offset="1" stop-color="#fff4d2"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#eeb979" stop-opacity=".05"/><stop offset=".4" stop-color="#f5cf86"/><stop offset="1" stop-color="#fde5b7" stop-opacity=".6"/></linearGradient>
+<path id="two" d="M0 139C7 119 32 97 47 79C61 62 67 49 67 34C67 14 57 5 42 5C28 5 17 11 14 21C29 21 30 42 16 43C9 44 4 39 4 31C4 14 23 0 45 0C71 0 87 13 87 35C87 56 69 72 53 86C38 99 19 115 13 125H60C78 125 87 119 92 101H95L87 141H0Z"/>
+</defs>
+<g fill="url(#foil)" stroke="#ffdea1" stroke-width=".65" transform="translate(50 13)"><use href="#two"/><path transform="translate(104)" fill-rule="evenodd" d="M50 0C82 0 100 34 100 72C100 110 82 144 50 144C18 144 0 110 0 72C0 34 18 0 50 0ZM50 4C26 4 20 32 20 72C20 112 26 140 50 140C74 140 80 112 80 72C80 32 74 4 50 4Z"/><use href="#two" x="214"/><path transform="translate(320)" d="M3 3H96V7C76 42 55 86 51 129C50 140 46 145 39 145C32 145 28 141 29 131C32 104 65 47 84 20H29C12 20 7 25 1 43H-2Z"/></g>
+<path d="M55 107C-31 154 71 155 270 95S547-11 435 33" fill="none" stroke="url(#line)" stroke-width="1"/>
+<g color="#ffe6ae"><use href="#shine" x="433" y="27" width="26" height="26"/><use href="#shine" x="18" y="117" width="21" height="21"/><use href="#shine" x="32" y="29" width="12" height="12"/><use href="#shine" x="374" y="115" width="9" height="9"/></g>
+</svg></h1>
+<p id="intro">新岁吉祥，喜气洋洋</p>
+</div>
+<div class="post">
+<button id="seal" aria-label="拆开新年信"><span class="envelope"><img src="./assets/images/envelope-red.webp" class="redBase" alt="烫金礼花与城市夜景压纹的新年红信封"><span class="inside"></span><span class="sheet"></span><img src="./assets/images/envelope-blue.webp" class="pocket bluePart" alt="烫金山水和星芒火漆的深蓝色信封" fetchpriority="high"><img class="flap bluePart" src="./assets/images/envelope-blue.webp" alt=""><img class="wax bluePart" src="./assets/images/envelope-blue.webp" alt=""><img class="pocket redPart" src="./assets/images/envelope-red.webp" alt=""><img class="flap redPart" src="./assets/images/envelope-red.webp" alt=""><img class="wax redPart" src="./assets/images/envelope-red.webp" alt=""><i></i></span></button>
+</div>
+<div class="openarea"><button class="primary" id="open"><svg><use href="#sealed"/></svg><span>元旦零点启封</span></button></div>
+<div class="count" id="count"><div class="lines" id="timerLabel">距离启封还有 · 北京时间</div><div id="timer" role="timer"></div></div>
+</section>
+<section id="show" hidden aria-label="跨年烟花">
+<div class="airTitle" id="skyline"></div>
+<div class="dock"><div id="hint">轻触夜空，绽放烟花</div><button class="glass" id="read"><svg><use href="#letter"/></svg>读信</button></div>
+</section>
+<section id="message" hidden aria-label="新年祝福">
+<article id="paper" tabindex="0">
+<div class="eyebrow lines">2027 · 01 · 01</div>
+<h2 id="salute"></h2><div id="prose"></div>
+<img alt="随信照片" id="memory" hidden><div id="moreMemory" class="moreImages"></div>
+<div id="signature"></div>
+<svg class="paperStar"><use href="#shine"/></svg>
+</article>
+<div class="actions"><button class="glass card" data-save><svg><use href="#save"/></svg>保存贺卡</button><button class="primary" id="wish"><svg><use href="#lamp"/></svg>放一盏灯</button></div>
+</section>
+<section id="wishPage" hidden aria-label="许愿">
+<div class="lampGroup"><div class="lantern" id="lantern" role="button" tabindex="0" aria-label="左右转动心愿灯，向上滑动放飞"><canvas id="lanternBody" width="1088" height="1216"></canvas></div></div>
+<div id="wishForm"><h2>把心愿写进灯里</h2>
+<input id="wishText" maxlength="36" aria-label="你的新年愿望" placeholder="新的一年，我希望…" autocomplete="off">
+<p>左右转动灯身，上滑放飞。心愿仅自己可见</p>
+<button id="release" class="primary"><svg><use href="#lamp"/></svg>放飞心愿</button></div>
+</section>
+<section id="ending" hidden aria-label="新年快乐">
+<div class="endtext"><div class="eyebrow lines">2027</div><h2>愿你所愿，皆有回响</h2><p id="echo"></p></div>
+<div class="dock"><div class="actions"><button class="glass" id="replay"><svg><use href="#again"/></svg>重播</button><button class="glass" data-save><svg><use href="#save"/></svg>保存贺卡</button><button class="primary" id="new"><svg><use href="#present"/></svg>逛广场</button></div></div>
+</section>
+<section id="fair" hidden aria-label="跨年广场">
+<canvas id="square" tabindex="0" aria-label="江畔跨年广场，和小羊一起迎羊年。按方向键或 WASD 行走，靠近后按 E 互动，按 M 打开导览"></canvas>
+<div class="quayTitle"><button id="backHome" class="circle" title="回到封面" aria-label="回到封面"><svg><use href="#letter"/></svg></button><div><small>2027</small><h2>跨年广场</h2></div></div>
+<button id="quest" class="glass" title="寻找下一颗星星" aria-label="寻找下一颗星星，集齐五颗放烟花">
+<svg viewBox="0 0 32 32"><path d="M16 2L20.3 10.8L30 12.3L23 19.1L24.7 28.7L16 24.2L7.3 28.7L9 19.1L2 12.3L11.7 10.8Z"/><path d="M16 2V17L2 12.3M16 17L24.7 28.7M16 17L7.3 28.7M16 17L30 12.3"/></svg><span>集星放烟花</span><b aria-live="polite">0 / 5</b></button>
+<div class="plazaDock">
+<div id="walkTips"><span>点击地面行走，点击摊位游玩</span><span>也可用 WASD 或方向键移动，按 E 互动</span></div>
+<button class="primary" id="visit" hidden></button>
+</div>
+<button class="glass" id="poster"><svg><use href="#save"/></svg>年度海报</button>
+<div id="joystick" aria-hidden="true"><i></i></div>
+<div id="award" hidden aria-live="polite"><canvas id="lambTrio" width="660" height="272" aria-hidden="true"></canvas><strong>三阳开泰</strong><span>喜迎羊年，愿你岁岁安康</span></div>
+<div id="loadingTown">正在点亮万家灯火…</div>
+</section>
+<section id="activity" hidden aria-label="庆典活动"><div class="booth"><button class="close circle" id="leave" aria-label="返回跨年广场"><svg><use href="#close"/></svg></button><div class="eyebrow">2027</div><h2 id="actTitle"></h2><div id="stage"></div></div></section>
+<section id="album" hidden aria-label="季节回顾"><div id="seasons"></div><div class="dock"><button id="skip" class="glass">直接看烟花</button></div></section>
+<section id="studio" hidden aria-label="烟花工坊"><div id="studioPad"><div id="shells"></div><div id="dyes"></div><div class="actions"><input maxlength="10" placeholder="写下名字或祝福" id="fireName" aria-label="文字烟花"><button class="primary" id="fireText">绽放</button></div></div><p id="studioTip">轻触夜空，放一朵自己的烟花</p></section>
+</main>
+<button id="secret" aria-label="许愿星"><svg><use href="#shine"/></svg></button>
+<dialog id="guidebook" aria-labelledby="guideTitle"><button class="close circle" aria-label="关闭导览"><svg><use href="#close"/></svg></button>
+<h2 id="guideTitle">广场导览</h2>
+<p>点地图让小羊带路，也可以直接进摊位。</p>
+<canvas id="mini" width="768" height="512" aria-label="广场全景地图，青色标记是你现在的位置"></canvas>
+<div id="stalls"></div>
+<button class="glass" id="guideStar">寻找下一颗星星</button>
+</dialog>
+<dialog id="pickup" class="sealDialog" aria-labelledby="pickupTitle">
+<button class="close circle" aria-label="回到封面"><svg><use href="#close"/></svg></button>
+<div class="eyebrow">NEW YEAR · 2027</div>
+<h2 id="pickupTitle">打开收到的新年信</h2>
+<p>粘贴完整的专属链接，或在下方选择下载的 HTML 文件。旧信仍需原站在元旦后提供开信服务。</p>
+<label for="incoming">专属链接</label>
+<input id="incoming" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴包含 #gift= 的链接" maxlength="8192">
+<div class="actions"><button id="useLink" class="primary">查看信封</button></div>
+<button class="primary" id="chooseLetter"><svg><use href="#letter"/></svg>选择新年信文件</button>
+<input type="file" id="letterFile" hidden>
+<small id="fileStatus" role="status"></small>
+</dialog>
+<dialog id="passwordBox" class="sealDialog" aria-labelledby="unlockTitle">
+<button class="close circle" aria-label="取消拆信"><svg><use href="#close"/></svg></button>
+<div class="eyebrow">2027 · NEW YEAR</div><h2 id="unlockTitle">输入拆信密码</h2>
+<p>这封信已到启封时间。请输入写信人单独告诉你的密码。</p>
+<form id="unlockForm"><label>拆信密码<input id="openPass" type="password" autocomplete="off" required maxlength="96" placeholder="输入密码"></label><small id="passMessage" role="status"></small>
+<button class="primary" id="unlockGo">拆开新年信</button></form></dialog>
+<dialog id="result"><button class="close circle" aria-label="关闭"><svg><use href="#close"/></svg></button><h2>新年贺卡</h2><img id="postcard" alt="可保存的新年贺卡"><div class="actions"><a download="2027新年贺卡.png" class="primary" id="saveImage">下载图片</a></div><small>手机上也可以长按图片保存</small></dialog>
+<div id="notice" role="status" hidden></div>
+<audio id="song" preload="none" loop src="./assets/audio/song.mp3"></audio>
+<script id="preset" type="application/json">{}</script>
+<script src="./config.js"></script>
+<script src="./js/sky.js"></script>
+<script src="./js/wish-lamp.js"></script>
+<script src="./js/winter-friends.js"></script>
+<script src="./js/river-plaza.js"></script>
+<script src="./js/celebration.js"></script>
+<script src="./js/new-year-seal.js"></script>
+<script src="./js/post-office.js"></script>
+<script src="./js/main.js"></script>
+</body></html>
